@@ -1,10 +1,12 @@
 # Welcome to the RPGBoardGame wiki!
-## Here is the board that the rolls are done 
-![](https://preview.ibb.co/mrS5nG/PreRoll.png)
+## Character Creation page. 
+### On click of Character, gives small summary and enlarges image. Stats update live in summary of character (Scrolls down more, zoomed out to 50% for this screenshot)
+![](https://image.ibb.co/dXiZ1b/Character_Selection.png)
+## Here is the board that the rolls are done. You can hover over any picture to see the stats of that particular character
+![](https://image.ibb.co/cHZUZw/PreRoll.png)
 ## After you roll, it displays the value and position that places you at. We have landed on superman.
-![](https://image.ibb.co/jCOd7G/Your_fate.png)
+![](https://image.ibb.co/jc8dSG/Your_fate.png)
 ## Here is an example of a battle scene
-### Health bars will adjust on hit. All enemies have a custom script that appears when they hit you, or miss you in the top left. Superman for example doesn't care that you hit him, he is superman after all so he doesn't hit you back often."
-![](https://image.ibb.co/c4zDpw/Battle_scene.png)
-## Animation appears through a gif over the enemy on hit
-![](https://image.ibb.co/bYRMbb/Animation_example.png)
+### Health bars will adjust on hit. All enemies have a custom script that appears when they hit you, or miss you in the top left. Mini icon displayed for you in your hp section based on your character and same for the enemy. Animation appears through an invisible background gif over character. All characters have invisible backgrounds on their Combat image and board image so it flows better with a background. There is sound that happens on attack and old school RPG music playing during combat scenes.
+![](https://image.ibb.co/cefE1b/Battle_scene.png)
+
